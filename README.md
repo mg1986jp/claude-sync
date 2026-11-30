@@ -9,6 +9,10 @@
 > - 速さを変えるとき：`settings.json` の `env` の `VOICE_REPLY_AIVIS_SPEED`（AivisSpeech の声）と `VOICE_REPLY_OS_SPEED`（Mac と Windows の声）で変える。どちらも倍率（`0.5`〜`2.0`）で書く。Claude Code を起動し直すと、その速さで読む。詳しくは [voice-reply の README](https://github.com/mg1986jp/voice-reply)
 >   - 版：`VOICE_REPLY_OS_SPEED` は voice-reply 0.4.0 から読む。それより前の版では読まれず、OS の声の速さは変わらない。`claude plugin list` で 0.4.0 より前なら、`claude plugin update voice-reply@mg1986jp` で 0.4.0 以降にしてから、Claude Code を起動し直す
 >   - ほかの場所でも設定しているとき：シェルの設定ファイルなどで同じ名前を設定しているときは、`settings.json` の値を変えるか消す（消すと、ほかの場所の値で読む）
+> - 名乗る名前を決めるとき：`settings.json` の `env` の `AI_NAME` は、その PC の Claude の名前（例：マイ、ウイ）。voice-reply は、これがあれば読み上げの頭で「はい、（名前）です。」と名乗る。空なら何も付けない。Claude Code を起動し直すと、その名前で名乗る。詳しくは [voice-reply の README](https://github.com/mg1986jp/voice-reply#読み上げの頭で名乗る名前)
+>   - 書く場所：名前は各 PC の `settings.json` に書く。その変更は commit も push もしない（commit すると、ほかの PC も同じ名前になるため）。`git status` に差分が出ても、そのままにしておく
+>   - 書き方：OS の声でも崩れないよう、カタカナかひらがなで書く。20文字までで、それより長いと使われない
+>   - 版：`AI_NAME` は voice-reply 0.5.0 から読む。それより前の版では読まれず、名乗らない。`claude plugin list` で 0.5.0 より前なら、`claude plugin update voice-reply@mg1986jp` で 0.5.0 以降にしてから、Claude Code を起動し直す
 > - 止めるとき：`/voice-reply:toggle off`（再開は `/voice-reply:toggle on`）
 > - 使わないとき：`settings.json` の `enabledPlugins` から `voice-reply@mg1986jp` を、`extraKnownMarketplaces` から `mg1986jp` を消す
 

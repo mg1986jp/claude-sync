@@ -10,7 +10,7 @@
 >   - 版：`VOICE_REPLY_OS_SPEED` は voice-reply 0.4.0 から読む。それより前の版では読まれず、OS の声の速さは変わらない。`claude plugin list` で 0.4.0 より前なら、`claude plugin update voice-reply@mg1986jp` で 0.4.0 以降にしてから、Claude Code を起動し直す
 >   - ほかの場所でも設定しているとき：シェルの設定ファイルなどで同じ名前を設定しているときは、`settings.json` の値を変えるか消す（消すと、ほかの場所の値で読む）
 > - 名乗る名前を決めるとき：`settings.json` の `env` の `AI_NAME` は、その PC の Claude の名前（例：マイ、ウイ）。voice-reply は、これがあれば読み上げの頭で「はい、（名前）です。」と名乗る。空なら何も付けない。Claude Code を起動し直すと、その名前で名乗る。詳しくは [voice-reply の README](https://github.com/mg1986jp/voice-reply#読み上げの頭で名乗る名前)
->   - 書く場所：名前は各 PC の `settings.json` に書く。その変更は commit も push もしない（commit すると、ほかの PC も同じ名前になるため）。`git status` に差分が出ても、そのままにしておく
+>   - 書く場所：名前は各 PC の `settings.json` に書く。名前は PC ごとに違う値なので、その PC の手元にだけ置く。`git status` に差分が出ても、そのままにしておく
 >   - OS の環境変数には書かない：`settings.json` の `env` の値は、OS の環境変数より優先される。そのため、OS 側に `AI_NAME` を書いても、`settings.json` の値（空も含む）で上書きされて使われない。名前は `settings.json` にだけ書く
 >   - 書き方：OS の声でも崩れないよう、カタカナかひらがなで書く。20文字までで、それより長いと使われない
 >   - 版：`AI_NAME` は voice-reply 0.5.0 から読む。それより前の版では読まれず、名乗らない。`claude plugin list` で 0.5.0 より前なら、`claude plugin update voice-reply@mg1986jp` で 0.5.0 以降にしてから、Claude Code を起動し直す

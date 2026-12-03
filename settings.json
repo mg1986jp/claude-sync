@@ -1,7 +1,7 @@
 {
   "env": {
     "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
-    "VOICE_REPLY_AIVIS_SPEED": "1.4",
+    "VOICE_REPLY_ENGINE_SPEED": "1.4",
     "VOICE_REPLY_OS_SPEED": "1.4",
     "AI_NAME": ""
   },

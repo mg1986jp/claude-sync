@@ -1,6 +1,17 @@
-# ===========================================
-# Claude Code - Git Ignore
-# ===========================================
+# ----- macOS -----
+.DS_Store
+
+# ----- Windows -----
+Thumbs.db
+desktop.ini
+
+# ----- IDE -----
+.idea/
+.vscode/
+*.swp
+
+# ----- Claude Code -----
+.claude/settings.local.json
 
 # ----- Session & History Data -----
 history.jsonl
@@ -50,18 +61,3 @@ backups/
 .last-update-result.json
 skills/
 downloads/
-
-# ----- macOS -----
-.DS_Store
-*.swp
-*~
-
-# ----- Node.js (for MCP servers) -----
-node_modules/
-npm-debug.log*
-yarn-error.log*
-
-# ----- IDE -----
-.idea/
-.vscode/
-*.sublime-*

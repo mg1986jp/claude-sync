@@ -45,13 +45,20 @@
     "command": "bash ~/.claude/scripts/status-line.sh"
   },
   "enabledPlugins": {
-    "voice-reply@mg1986jp": true
+    "voice-reply@mg1986jp": true,
+    "voice-reply-dev@mg1986jp-dev": true
   },
   "extraKnownMarketplaces": {
     "mg1986jp": {
       "source": {
         "source": "github",
         "repo": "mg1986jp/claude-plugins"
+      }
+    },
+    "mg1986jp-dev": {
+      "source": {
+        "source": "github",
+        "repo": "mg1986jp/claude-plugins-dev"
       }
     }
   },

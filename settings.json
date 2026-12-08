@@ -44,6 +44,9 @@
     "type": "command",
     "command": "bash ~/.claude/scripts/status-line.sh"
   },
+  "enabledPlugins": {
+    "voice-reply@mg1986jp": true
+  },
   "extraKnownMarketplaces": {
     "mg1986jp": {
       "source": {
@@ -73,8 +76,5 @@
       "$defaults",
       "git commit and git push to the working repository are allowed"
     ]
-  },
-  "enabledPlugins": {
-    "voice-reply@mg1986jp": true
   }
 }
